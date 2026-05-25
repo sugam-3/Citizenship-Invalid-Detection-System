@@ -1,0 +1,50 @@
+# ------------------------
+# Python
+# ------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.env
+*.log
+
+# ------------------------
+# Virtual environment
+# ------------------------
+backend/venv/
+venv/
+
+# ------------------------
+# Django specific
+# ------------------------
+*.db
+*.sqlite3
+/staticfiles/
+media/
+
+# ------------------------
+# Node / Frontend
+# ------------------------
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# ------------------------
+# Large binaries (DLL, shared libraries, etc.)
+# ------------------------
+*.dll
+*.so
+*.pyd
+
+# ------------------------
+# IDE / Editor
+# ------------------------
+.vscode/
+.idea/
+
+# ------------------------
+# OS-specific
+# ------------------------
+.DS_Store
+Thumbs.db
